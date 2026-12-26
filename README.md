@@ -1,39 +1,53 @@
-# Data Visualization Charts Assignment
+# Python Data Visualization Assignment
 
-## Description
-This assignment demonstrates different types of data visualization using Python. The charts were created using Matplotlib and NumPy to display and interpret data in different visual formats.
+A practical Python assignment exploring how data can be communicated through different chart types. The notebook contains chart examples and the repository includes exported visualisation images.
 
-## Charts Included
-1. Line Chart
-2. Pie Chart
-3. Scatter Plot
-4. Histogram
-5. Box Plot
-6. Area Chart
-7. Stacked Bar Chart
-8. Bubble Chart
-9. Heatmap
-10. Radar Chart
-11. Donut Chart
-12. Waterfall Chart
-13. Treemap
-14. Candlestick Chart
-15. Gantt Chart
-16. Funnel Chart
-17. Polar Area Chart
-18. Violin Plot
-19. Density Plot
+## Topics Demonstrated
 
-## Technologies Used
+- Line, pie, scatter, histogram, and box plots
+- Area and stacked bar charts
+- Bubble charts and heatmaps
+- Radar and donut charts
+- Waterfall charts and treemaps
+- Candlestick and Gantt charts
+- Funnel and polar charts
+- Violin and density plots
+
+## Repository Contents
+
+| File | Purpose |
+|---|---|
+| `task 8 & 9.ipynb` | Main Jupyter Notebook with the practical exercises |
+| `student_marks.png` | Student marks chart image |
+| `student_marks_trend.png` | Student marks trend chart image |
+
+## Tools
+
 - Python
+- Jupyter Notebook
 - Matplotlib
-- NumPy
+- NumPy (where used by the notebook)
 
-## How to Run
-1. Open the Jupyter Notebook.
-2. Make sure Python and the required libraries are installed.
-3. Run each code cell in order.
-4. View the generated charts and visualizations.
+## Run the Notebook
 
-## Conclusion
-The assignment helped demonstrate how different visualization techniques can be used to present, compare, and understand data effectively.
+1. Install Python.
+2. Install Jupyter and the libraries imported by the notebook:
+
+   ```bash
+   python -m pip install jupyter matplotlib numpy
+   ```
+
+3. Open `task 8 & 9.ipynb` in Jupyter Notebook or Visual Studio Code.
+4. Run the cells in order.
+
+## Learning Outcome
+
+The work demonstrates practical familiarity with selecting and producing visualisations for different ways of comparing, summarising, and exploring data.
+
+## Author
+
+Allan Efedha
+
+---
+
+Academic practical work. Chart output and package requirements should be checked against the notebook before reuse.
